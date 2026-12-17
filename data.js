@@ -12,7 +12,7 @@ window.DATA = {
       "focus": "Pemrograman, web, backend, database, API, IoT",
       "project_status": "Aktif mengembangkan proyek",
       "id": "p",
-      "photo_url": ""
+      "photo_url": "uploads/1797500888129.jpeg"
     }
   ],
   "educations": [
