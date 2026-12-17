@@ -25,6 +25,16 @@ window.DATA = {
       "end_year": "2028",
       "description": "Mahasiswa Informatika yang tertarik pada pengembangan web dan teknologi. Selama kuliah, saya mempelajari pemrograman, basis data, dan rekayasa perangkat lunak, lalu menerapkannya lewat berbagai tugas dan proyek. Saya senang belajar hal baru, memecahkan masalah, dan membangun solusi digital yang bermanfaat serta mudah digunakan.",
       "sort_order": 3
+    },
+    {
+      "institution": "MAS JEUMALA AMAL",
+      "level": "Madrasah Aliyah ",
+      "program": "MIPA",
+      "start_year": "2021",
+      "end_year": "2023",
+      "description": "Menempuh pendidikan menengah dengan jurusan [Nama Jurusan]. Di masa ini saya mulai tertarik pada dunia teknologi, sekaligus melatih kemampuan berpikir logis, disiplin, dan bekerja sama dalam tim. Pengalaman tersebut menjadi bekal saya untuk melanjutkan studi di bidang Informatika.",
+      "sort_order": 2,
+      "id": "72e72e5f-5392-4a77-829d-97893ba77fd8"
     }
   ],
   "skills": [
