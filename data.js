@@ -24,7 +24,7 @@ window.DATA = {
       "start_year": "2024",
       "end_year": "2028",
       "description": "Mahasiswa Informatika yang tertarik pada pengembangan web dan teknologi. Selama kuliah, saya mempelajari pemrograman, basis data, dan rekayasa perangkat lunak, lalu menerapkannya lewat berbagai tugas dan proyek. Saya senang belajar hal baru, memecahkan masalah, dan membangun solusi digital yang bermanfaat serta mudah digunakan.",
-      "sort_order": 1
+      "sort_order": 3
     }
   ],
   "skills": [
