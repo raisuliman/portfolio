@@ -35,6 +35,16 @@ window.DATA = {
       "description": "Menempuh pendidikan menengah dengan jurusan [Nama Jurusan]. Di masa ini saya mulai tertarik pada dunia teknologi, sekaligus melatih kemampuan berpikir logis, disiplin, dan bekerja sama dalam tim. Pengalaman tersebut menjadi bekal saya untuk melanjutkan studi di bidang Informatika.",
       "sort_order": 2,
       "id": "72e72e5f-5392-4a77-829d-97893ba77fd8"
+    },
+    {
+      "institution": "SMPN 1 SAMALANGA",
+      "level": "SMP",
+      "program": "IPA",
+      "start_year": "2018",
+      "end_year": "2020",
+      "description": "Menempuh pendidikan menengah pertama dan membangun dasar pengetahuan serta kebiasaan belajar yang baik. Di masa ini saya mulai mengenal komputer, aktif mengikuti kegiatan sekolah, dan belajar bertanggung jawab serta bekerja sama dengan teman.",
+      "sort_order": 1,
+      "id": "6277391f-99ce-448e-a7d7-2db22035199c"
     }
   ],
   "skills": [
