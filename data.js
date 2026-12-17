@@ -18,12 +18,12 @@ window.DATA = {
   "educations": [
     {
       "id": "e",
-      "institution": "Nama institusi (contoh, ganti di admin)",
-      "level": "Jenjang",
-      "program": "Program studi",
-      "start_year": "Tahun masuk",
-      "end_year": "Tahun selesai",
-      "description": "Tulis deskripsi pendidikan di dashboard admin.",
+      "institution": "UNIVERSITAS ISLAM KEBANGSAAN INDONESIA",
+      "level": "S1",
+      "program": "INFORMATIKA",
+      "start_year": "2024",
+      "end_year": "2028",
+      "description": "Mahasiswa Informatika yang tertarik pada pengembangan web dan teknologi. Selama kuliah, saya mempelajari pemrograman, basis data, dan rekayasa perangkat lunak, lalu menerapkannya lewat berbagai tugas dan proyek. Saya senang belajar hal baru, memecahkan masalah, dan membangun solusi digital yang bermanfaat serta mudah digunakan.",
       "sort_order": 1
     }
   ],
