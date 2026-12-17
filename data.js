@@ -306,11 +306,11 @@ window.DATA = {
   "contacts": [
     {
       "id": "c",
-      "whatsapp": "",
-      "email": "",
-      "instagram": "",
-      "github": "",
-      "tiktok": ""
+      "whatsapp": "085262991043",
+      "email": "raisuliman263@gmail.com",
+      "instagram": "raisulimann",
+      "github": "raisuliman263-rgb",
+      "tiktok": "raisul02512"
     }
   ],
   "settings": [
